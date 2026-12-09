@@ -25,7 +25,7 @@ class Api::V1::Accounts::ChatbotDatabaseCredentialsController < Api::V1::Account
     Chatbot::DatabaseQuery.new(@chatbot_database_credential, '').test_connection
     head :ok
   rescue Chatbot::DatabaseQuery::Error => e
-    render_could_not_create_error(e.message)
+    render json: { message: e.message }, status: :unprocessable_entity
   end
 
   # Runs the SELECT with sample answers so the admin can see the columns before publishing.
@@ -33,7 +33,7 @@ class Api::V1::Accounts::ChatbotDatabaseCredentialsController < Api::V1::Account
     values = params[:values]&.to_unsafe_h || {}
     render json: Chatbot::DatabaseQuery.new(@chatbot_database_credential, params[:sql]).run(values)
   rescue Chatbot::DatabaseQuery::Error => e
-    render_could_not_create_error(e.message)
+    render json: { message: e.message }, status: :unprocessable_entity
   end
 
   private
