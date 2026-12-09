@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.1].define(version: 2026_10_28_120000) do
+ActiveRecord::Schema[7.1].define(version: 2026_12_09_190000) do
   # These extensions should be enabled to support this database
   enable_extension "pg_stat_statements"
   enable_extension "pg_trgm"
@@ -768,6 +768,74 @@ ActiveRecord::Schema[7.1].define(version: 2026_10_28_120000) do
     t.string "phone_number_health_error", limit: 500
     t.index ["phone_number_health_checked_at"], name: "index_channel_whatsapp_on_phone_number_health_checked_at"
     t.index ["phone_number"], name: "index_channel_whatsapp_on_phone_number", unique: true
+  end
+
+  create_table "chatbot_data_tables", force: :cascade do |t|
+    t.bigint "account_id", null: false
+    t.string "name", null: false
+    t.jsonb "columns", default: [], null: false
+    t.jsonb "rows", default: [], null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["account_id", "name"], name: "index_chatbot_data_tables_on_account_id_and_name", unique: true
+  end
+
+  create_table "chatbot_database_credentials", force: :cascade do |t|
+    t.bigint "account_id", null: false
+    t.string "name", null: false
+    t.string "host", null: false
+    t.integer "port", default: 5432, null: false
+    t.string "database", null: false
+    t.string "username", null: false
+    t.text "password"
+    t.string "ssl_mode", default: "prefer", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["account_id", "name"], name: "index_chatbot_database_credentials_on_account_id_and_name", unique: true
+  end
+
+  create_table "chatbot_flow_versions", force: :cascade do |t|
+    t.bigint "chatbot_flow_id", null: false
+    t.bigint "published_by_id"
+    t.integer "number", null: false
+    t.jsonb "graph", default: {}, null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["chatbot_flow_id", "number"], name: "index_chatbot_flow_versions_on_chatbot_flow_id_and_number", unique: true
+  end
+
+  create_table "chatbot_flows", force: :cascade do |t|
+    t.bigint "account_id", null: false
+    t.bigint "inbox_id"
+    t.string "name", null: false
+    t.text "description"
+    t.integer "status", default: 0, null: false
+    t.jsonb "graph", default: {}, null: false
+    t.jsonb "settings", default: {}, null: false
+    t.datetime "published_at"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["account_id"], name: "index_chatbot_flows_on_account_id"
+    t.index ["inbox_id"], name: "index_chatbot_flows_on_inbox_id", unique: true
+  end
+
+  create_table "chatbot_sessions", force: :cascade do |t|
+    t.bigint "account_id", null: false
+    t.bigint "chatbot_flow_id", null: false
+    t.bigint "chatbot_flow_version_id", null: false
+    t.bigint "conversation_id", null: false
+    t.integer "status", default: 0, null: false
+    t.string "current_node_id"
+    t.jsonb "stack", default: [], null: false
+    t.jsonb "trail", default: [], null: false
+    t.jsonb "variables", default: {}, null: false
+    t.datetime "last_activity_at"
+    t.datetime "unrecognized_at"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["account_id"], name: "index_chatbot_sessions_on_account_id"
+    t.index ["chatbot_flow_id"], name: "index_chatbot_sessions_on_chatbot_flow_id"
+    t.index ["conversation_id"], name: "index_chatbot_sessions_on_conversation_id", unique: true
   end
 
   create_table "companies", force: :cascade do |t|
