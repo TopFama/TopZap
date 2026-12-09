@@ -147,6 +147,15 @@ Rails.application.routes.draw do
             post :reset_access_token, on: :member
             post :reset_secret, on: :member
           end
+          resources :chatbot_flows do
+            post :publish, on: :member
+            post :pause, on: :member
+          end
+          resources :chatbot_data_tables
+          resources :chatbot_database_credentials do
+            post :test, on: :member
+            post :run_query, on: :member
+          end
           resources :contact_inboxes, only: [] do
             collection do
               post :filter

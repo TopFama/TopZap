@@ -357,6 +357,7 @@ en:
       sla_missed_next_response: 'SLA target next response missed for conversation (#%{display_id})'
       sla_missed_resolution: 'SLA target resolution missed for conversation (#%{display_id})'
       voice_call_missed: 'Missed call · %{inbox_name}'
+      chatbot_handoff: 'Conversation (#%{display_id}) was transferred to you by the chatbot in %{inbox_name}'
     attachment: 'Attachment'
     no_content: 'No content'
   conversations:
@@ -1139,3 +1140,11 @@ en:
       name_required: "Contact name is required."
       invalid_csat: "send_csat must be true or false."
       template_required: "Choose an approved template with the configured name and language. Sync inbox templates if needed."
+  chatbot:
+    back_option: "Back"
+    type_option_number: "Type the number of the option you want."
+    database:
+      only_select: "The query must be a single SELECT."
+    handoff_note:
+      title: "Transferred by the chatbot %{flow}"
+      path: "Path in the bot"

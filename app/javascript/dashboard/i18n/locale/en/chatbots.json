@@ -1,0 +1,341 @@
+{
+  "CHATBOTS": {
+    "HEADER": "Chatbots",
+    "DESCRIPTION": "Build the automated service of your inboxes: menus, questions and the moment a person takes over the conversation.",
+    "LIST": {
+      "LOADING": "Loading chatbots...",
+      "NEW": "New chatbot",
+      "EMPTY_TITLE": "No chatbots yet",
+      "EMPTY_DESCRIPTION": "Create the first one from a ready-made template and adjust menus and messages your way.",
+      "NO_DESCRIPTION": "No description",
+      "NO_INBOX": "No inbox selected",
+      "BLOCKS": "{n} blocks",
+      "EDIT": "Edit",
+      "PAUSE": "Pause",
+      "ACTIVATE": "Activate"
+    },
+    "STATUS": {
+      "PUBLISHED": "Active",
+      "DRAFT": "Draft",
+      "PAUSED": "Paused"
+    },
+    "REPLY_MODE": {
+      "LABEL": "How does the customer choose an option?",
+      "NATIVE_SHORT": "WhatsApp button menu",
+      "TEXT_SHORT": "Typed menu (1, 2, 3...)",
+      "AUTO": {
+        "NAME": "Automatic",
+        "HELP": "Buttons on official WhatsApp and typed numbers on other channels."
+      },
+      "NATIVE_MENU": {
+        "NAME": "Buttons and list",
+        "HELP": "The customer taps the option. Only works on official WhatsApp (API)."
+      },
+      "NUMBERED_TEXT": {
+        "NAME": "Type the number",
+        "HELP": "The customer replies 1, 2, 3... Works on any channel, such as Evolution."
+      },
+      "NATIVE_WARNING": "This inbox is not an official WhatsApp inbox. Buttons will not show; use the typed number mode."
+    },
+    "TABLES": {
+      "TITLE": "Data tables",
+      "DESCRIPTION": "Lists the chatbot looks up, such as stores by state.",
+      "NEW": "New table",
+      "EMPTY": "No tables yet.",
+      "SUMMARY": "{rows} rows · columns: {columns}",
+      "NEW_COLUMN": "column{n}",
+      "EDIT_TITLE": "Data table",
+      "EDIT_DESCRIPTION": "Edit it like a spreadsheet. The chatbot uses the column names to search and to build messages.",
+      "SAVE": "Save table",
+      "NAME_LABEL": "Table name",
+      "NAME_PLACEHOLDER": "E.g. Stores",
+      "ADD_ROW": "Add row"
+    },
+    "DELETE": {
+      "TITLE": "Delete the chatbot {name}?",
+      "DESCRIPTION": "Ongoing conversations with this chatbot will no longer be answered automatically.",
+      "CONFIRM": "Delete"
+    },
+    "API": {
+      "ERROR": "Could not complete the action. Please try again.",
+      "DELETED": "Chatbot deleted.",
+      "SAVED": "Changes saved.",
+      "PUBLISHED": "Chatbot published. It is now replying."
+    },
+    "NEW": {
+      "TITLE": "New chatbot",
+      "STEP_1": "Template",
+      "STEP_2": "Inbox",
+      "STEP_3": "Timing",
+      "STEP_1_DESCRIPTION": "Give it a name and choose where to start.",
+      "STEP_2_DESCRIPTION": "Choose which inbox (number) replies with this chatbot.",
+      "STEP_3_DESCRIPTION": "Set what happens when the customer stops replying. You can change it later.",
+      "NAME_LABEL": "Chatbot name",
+      "NAME_PLACEHOLDER": "E.g. Laura - Support",
+      "TEMPLATE_LABEL": "Start from",
+      "CANCEL": "Cancel",
+      "BACK": "Back",
+      "NEXT": "Continue",
+      "CREATE": "Create chatbot"
+    },
+    "TEMPLATES": {
+      "BLANK": {
+        "NAME": "Blank",
+        "DESCRIPTION": "A start menu and the transfer to an agent."
+      },
+      "LAURA_CLOUD": {
+        "NAME": "Laura - official WhatsApp (API)",
+        "DESCRIPTION": "Laura's full service with WhatsApp button and list menus."
+      },
+      "LAURA_EVOLUTION": {
+        "NAME": "Laura - Evolution",
+        "DESCRIPTION": "Laura's full service with menus answered by typing the number."
+      }
+    },
+    "INBOX": {
+      "LABEL": "Inbox that replies",
+      "HELP": "Chatbot messages are sent from this inbox's number. Each inbox takes one chatbot.",
+      "EMPTY": "No inboxes yet.",
+      "CHANNEL": {
+        "WHATSAPP": "Official WhatsApp",
+        "API": "API (Evolution and others)",
+        "WEBSITE": "Website chat",
+        "OTHER": "Other channel"
+      }
+    },
+    "TIMING": {
+      "INACTIVITY_TITLE": "Customer stopped replying",
+      "INACTIVITY_BEFORE": "If the customer stays",
+      "INACTIVITY_AFTER": "minutes without replying, close and send:",
+      "INACTIVITY_PLACEHOLDER": "Closing message",
+      "MENU_TITLE": "Menu validity",
+      "MENU_BEFORE": "After",
+      "MENU_AFTER": "minutes without a reply, the customer's next message starts over.",
+      "UNRECOGNIZED_TITLE": "When the chatbot does not understand the reply",
+      "COOLDOWN_BEFORE": "Repeat this notice at most every",
+      "COOLDOWN_AFTER": "minutes.",
+      "DELAY_BEFORE": "Wait",
+      "DELAY_AFTER": "milliseconds between messages."
+    },
+    "EDITOR": {
+      "LOOSE_BLOCKS": "Unlinked blocks",
+      "START": "Start",
+      "STEP": "Step {n}",
+      "TARGET_PLACEHOLDER": "Choose the next block",
+      "TARGET_EXISTING": "Go to an existing block",
+      "TARGET_NEW": "Create a new block",
+      "SET_START": "Start here",
+      "DELETE_BLOCK": "Delete block",
+      "UNSAVED": "Unsaved changes",
+      "TAB_FLOW": "Flow",
+      "TAB_SETTINGS": "Settings",
+      "PROBLEMS": "{n} block to review | {n} blocks to review",
+      "TEST": "Test",
+      "SAVE": "Save",
+      "PUBLISH": "Publish",
+      "ADD_BLOCK": "Add block"
+    },
+    "BLOCKS": {
+      "MESSAGE": {
+        "NAME": "Message",
+        "HELP": "Sends a text and, optionally, a link or a contact card. Then moves to the next block.",
+        "TEXT_LABEL": "Message text"
+      },
+      "MENU": {
+        "NAME": "Menu",
+        "HELP": "Asks a question with options. Each option takes the customer to a block.",
+        "TEXT_LABEL": "Menu question"
+      },
+      "QUESTION": {
+        "NAME": "Question",
+        "HELP": "Asks the customer for a piece of information, checks it and stores the answer.",
+        "TEXT_LABEL": "What to ask"
+      },
+      "CONDITION": {
+        "NAME": "Condition",
+        "HELP": "Follows different paths depending on a stored answer."
+      },
+      "TABLE_MENU": {
+        "NAME": "Menu from a table",
+        "HELP": "Builds the menu options from a table column (for example, the states).",
+        "TEXT_LABEL": "Menu question"
+      },
+      "TABLE_SEARCH": {
+        "NAME": "Table search",
+        "HELP": "Shows a list from the table and finds the row the customer types (code or name).",
+        "TEXT_LABEL": "Text before the list"
+      },
+      "WEBHOOK": {
+        "NAME": "External action",
+        "HELP": "Sends the customer's answers to another system (for example, an n8n flow) and uses the response."
+      },
+      "HANDOFF": {
+        "NAME": "Transfer to an agent",
+        "HELP": "Hands the conversation to a person. The chatbot stops replying until the conversation is resolved.",
+        "TEXT_LABEL": "Message to the customer before transferring"
+      },
+      "END": {
+        "NAME": "End",
+        "HELP": "Ends the automated service. The customer's next message starts over.",
+        "TEXT_LABEL": "Goodbye message"
+      },
+      "DB_QUERY": {
+        "NAME": "Database query",
+        "HELP": "Looks up data in a PostgreSQL database (for example, the ERP) with the customer's answers and sends the result in a message."
+      }
+    },
+    "FIELDS": {
+      "BLOCK_NAME": "Block name",
+      "URL_PLACEHOLDER": "https://",
+      "WEBHOOK_URL": "Address (URL)",
+      "WEBHOOK_HELP": "Must start with https. If the system returns a message field, it is sent to the customer.",
+      "INSERT": "Insert:",
+      "CONTACT_NAME": "Customer name",
+      "LINK": "Send a link",
+      "LINK_LABEL": "Link text (e.g. Open Pix)",
+      "CONTACT": "Send a contact",
+      "CONTACT_CARD_NAME": "Contact name",
+      "CONTACT_CARD_PHONE": "Phone with country and area code",
+      "OPTIONS": "Options",
+      "OPTIONS_HELP_NATIVE": "Up to 3 options become buttons; 4 to 10 become a list. Up to 24 characters per option.",
+      "OPTIONS_HELP_TEXT": "The customer replies by typing the option number. Up to 10 options.",
+      "OPTION_PLACEHOLDER": "Option text",
+      "ADD_OPTION": "Add option",
+      "VALIDATION": "Expected answer type",
+      "INVALID_TEXT": "Message when the answer is invalid",
+      "TABLE": "Table",
+      "COLUMN": "Column that becomes the options",
+      "FILTER": "Show only rows where",
+      "NO_FILTER": "All rows",
+      "SEARCH_COLUMNS": "The customer can search by",
+      "LIST_TEMPLATE": "How to show each row",
+      "LIST_TEMPLATE_HELP": "Write column names between double curly braces, as in the template example.",
+      "NOT_FOUND_TEXT": "Message when nothing is found",
+      "VARIABLE": "Store the answer as",
+      "VARIABLE_PLACEHOLDER": "E.g. cpf",
+      "VARIABLE_HELP": "Use this name to reuse the answer in other messages.",
+      "RULES": "Rules",
+      "ADD_RULE": "Add rule",
+      "ELSE": "If no rule applies, go to",
+      "TEAM": "Receiving team",
+      "ANY_TEAM": "Everyone in the inbox",
+      "AGENT": "Agent",
+      "ANY_AGENT": "Whoever is available",
+      "AGENT_HELP": "If you choose an agent, the conversation arrives already assigned to them.",
+      "LABELS": "Conversation labels",
+      "HANDOFF_PUSH": "Whoever receives the conversation gets a TopZap push notification and a note with the path the customer took in the chatbot.",
+      "BACK": "Allow going back",
+      "BACK_HELP": "The customer types 0 to return to the previous step.",
+      "NEXT": "Then go to",
+      "NEXT_SUCCESS": "If it works, go to",
+      "NEXT_ERROR": "If it fails, go to"
+    },
+    "VALIDATIONS": {
+      "TEXT": "Any text",
+      "NUMBER": "Number",
+      "CPF": "CPF",
+      "EMAIL": "Email",
+      "DATE": "Date (day/month/year)"
+    },
+    "OPERATORS": {
+      "EQUALS": "equals",
+      "NOT_EQUALS": "is different from",
+      "CONTAINS": "contains",
+      "PRESENT": "is filled in",
+      "BLANK": "is empty"
+    },
+    "PROBLEMS": {
+      "TEXT": "Write this block's message.",
+      "TARGET": "Choose the next block for every exit.",
+      "OPTIONS": "Add at least one option.",
+      "OPTION_LABEL": "There is an option without text.",
+      "VARIABLE": "Say under which name to store the answer.",
+      "TABLE": "Choose the table.",
+      "URL": "Enter an address that starts with https.",
+      "CREDENTIAL": "Choose the database connection.",
+      "SQL": "Write the query starting with SELECT.",
+      "ROW_TEMPLATE": "Set how each result row is shown."
+    },
+    "PREVIEW": {
+      "TITLE": "Test conversation",
+      "MODE_NATIVE": "Simulation with WhatsApp buttons. Nothing is sent.",
+      "MODE_TEXT": "Typed simulation. Nothing is sent.",
+      "RESTART": "Restart",
+      "ONLINE": "online",
+      "SEE_OPTIONS": "See options",
+      "INPUT_PLACEHOLDER": "Type as if you were the customer",
+      "CONTACT_NAME": "Maria",
+      "BACK": "Back",
+      "TYPE_NUMBER": "Type the number of the option you want.",
+      "WEBHOOK": "External action (simulated as success)",
+      "HANDOFF": "Conversation transferred to an agent",
+      "FINISHED": "Automated service ended",
+      "MISSING_BLOCK": "This path has no next block yet",
+      "FIRST_MESSAGE": "Hi",
+      "DB_QUERY": "Database query (simulated as success)"
+    },
+    "SETTINGS": {
+      "INBOX_TITLE": "Inbox and reply mode",
+      "TIMING_TITLE": "Timing and automatic messages"
+    },
+    "DATABASE": {
+      "TITLE": "Database connections",
+      "DESCRIPTION": "Credentials of PostgreSQL databases the chatbot can query, such as the ERP.",
+      "NEW": "New connection",
+      "EMPTY": "No connections yet.",
+      "SUMMARY": "{host}:{port} · database {database} · SSL {ssl}",
+      "EDIT_TITLE": "Database connection",
+      "EDIT_DESCRIPTION": "Enter the PostgreSQL access details. Use a read-only user.",
+      "SAVE": "Save connection",
+      "NAME": "Connection name",
+      "NAME_PLACEHOLDER": "E.g. SETA ERP",
+      "HOST": "Server (host)",
+      "HOST_PLACEHOLDER": "E.g. db.company.com",
+      "PORT": "Port",
+      "DATABASE": "Database",
+      "USERNAME": "User",
+      "PASSWORD": "Password",
+      "PASSWORD_KEEP": "Leave blank to keep the current one",
+      "SSL_MODE": "SSL mode",
+      "SSL_OPTION": "{mode} — {help}",
+      "SSL": {
+        "DISABLE": "no encryption",
+        "ALLOW": "uses SSL only if the server requires it",
+        "PREFER": "tries SSL and falls back to no SSL",
+        "REQUIRE": "always SSL, without checking the certificate",
+        "VERIFY_CA": "SSL checking who issued the certificate",
+        "VERIFY_FULL": "SSL checking the certificate and the server address"
+      },
+      "TEST": "Test connection",
+      "TEST_OK": "Connection is working.",
+      "SECURITY_HELP": "The password is stored on the server and is never shown again. The chatbot only runs read queries (SELECT).",
+      "DELETE_TITLE": "Delete the connection {name}?",
+      "DELETE_DESCRIPTION": "Query blocks that use this connection will stop working."
+    },
+    "DB_QUERY": {
+      "CREDENTIAL": "Database connection",
+      "CREDENTIAL_PLACEHOLDER": "Choose the connection",
+      "CREDENTIAL_HELP": "Connections are registered in the chatbot list, under Database connections.",
+      "SQL": "Query (SELECT)",
+      "SQL_PLACEHOLDER": "select column1, column2 from table where cpf = {'{{'}cpf{'}}'}",
+      "SQL_HELP": "Write the answer name between double curly braces, without quotes, where it goes in the query. The value is sent separately from the query text, safely.",
+      "INSERT_ANSWER": "Insert customer's answer:",
+      "TEST_TITLE": "Test the query",
+      "SAMPLE_PLACEHOLDER": "Sample value",
+      "RUN": "Run query",
+      "RUN_RESULT": "The query worked and returned {n} row. | The query worked and returned {n} rows.",
+      "COLUMNS": "Result columns",
+      "COLUMNS_HELP": "Tap a column to add it to the message and choose how its value is shown.",
+      "FORMATS": {
+        "TEXT": "Text",
+        "DATE": "Date",
+        "MONEY": "Money (R$)"
+      },
+      "INTRO": "Text before the list",
+      "ROW": "How to show each row",
+      "ROW_HELP": "This part repeats for every row found. numero is the row position (1, 2, 3...).",
+      "FOOTER": "Text after the list",
+      "PREVIEW": "Message preview"
+    }
+  }
+}

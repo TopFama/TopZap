@@ -1,0 +1,341 @@
+{
+  "CHATBOTS": {
+    "HEADER": "Chatbots",
+    "DESCRIPTION": "Monte o atendimento automático das suas caixas de entrada: menus, perguntas e o momento de passar a conversa para uma pessoa.",
+    "LIST": {
+      "LOADING": "Carregando chatbots...",
+      "NEW": "Novo chatbot",
+      "EMPTY_TITLE": "Nenhum chatbot ainda",
+      "EMPTY_DESCRIPTION": "Crie o primeiro a partir de um modelo pronto e ajuste os menus e mensagens do seu jeito.",
+      "NO_DESCRIPTION": "Sem descrição",
+      "NO_INBOX": "Nenhuma caixa de entrada escolhida",
+      "BLOCKS": "{n} blocos",
+      "EDIT": "Editar",
+      "PAUSE": "Pausar",
+      "ACTIVATE": "Ativar"
+    },
+    "STATUS": {
+      "PUBLISHED": "Ativo",
+      "DRAFT": "Rascunho",
+      "PAUSED": "Pausado"
+    },
+    "REPLY_MODE": {
+      "LABEL": "Como o cliente escolhe as opções?",
+      "NATIVE_SHORT": "Menu com botões do WhatsApp",
+      "TEXT_SHORT": "Menu por digitação (1, 2, 3...)",
+      "AUTO": {
+        "NAME": "Automático",
+        "HELP": "Botões no WhatsApp oficial e números digitados nos demais canais."
+      },
+      "NATIVE_MENU": {
+        "NAME": "Botões e lista",
+        "HELP": "O cliente toca na opção. Só funciona no WhatsApp oficial (API)."
+      },
+      "NUMBERED_TEXT": {
+        "NAME": "Digitar o número",
+        "HELP": "O cliente responde 1, 2, 3... Funciona em qualquer canal, como Evolution."
+      },
+      "NATIVE_WARNING": "Esta caixa de entrada não é do WhatsApp oficial. Os botões não vão aparecer; use o modo de digitar o número."
+    },
+    "TABLES": {
+      "TITLE": "Tabelas de dados",
+      "DESCRIPTION": "Listas que o chatbot consulta, como lojas por estado.",
+      "NEW": "Nova tabela",
+      "EMPTY": "Nenhuma tabela cadastrada.",
+      "SUMMARY": "{rows} linhas · colunas: {columns}",
+      "NEW_COLUMN": "coluna{n}",
+      "EDIT_TITLE": "Tabela de dados",
+      "EDIT_DESCRIPTION": "Edite como uma planilha. O chatbot usa o nome das colunas para buscar e montar as mensagens.",
+      "SAVE": "Salvar tabela",
+      "NAME_LABEL": "Nome da tabela",
+      "NAME_PLACEHOLDER": "Ex.: Lojas",
+      "ADD_ROW": "Adicionar linha"
+    },
+    "DELETE": {
+      "TITLE": "Excluir o chatbot {name}?",
+      "DESCRIPTION": "As conversas em andamento com este chatbot deixam de ser respondidas automaticamente.",
+      "CONFIRM": "Excluir"
+    },
+    "API": {
+      "ERROR": "Não foi possível concluir. Tente novamente.",
+      "DELETED": "Chatbot excluído.",
+      "SAVED": "Alterações salvas.",
+      "PUBLISHED": "Chatbot publicado. Ele já está respondendo."
+    },
+    "NEW": {
+      "TITLE": "Novo chatbot",
+      "STEP_1": "Modelo",
+      "STEP_2": "Caixa de entrada",
+      "STEP_3": "Tempos",
+      "STEP_1_DESCRIPTION": "Dê um nome e escolha por onde começar.",
+      "STEP_2_DESCRIPTION": "Escolha qual caixa de entrada (número) vai responder com este chatbot.",
+      "STEP_3_DESCRIPTION": "Defina o que acontece quando o cliente para de responder. Você pode mudar depois.",
+      "NAME_LABEL": "Nome do chatbot",
+      "NAME_PLACEHOLDER": "Ex.: Laura - Atendimento",
+      "TEMPLATE_LABEL": "Começar a partir de",
+      "CANCEL": "Cancelar",
+      "BACK": "Voltar",
+      "NEXT": "Continuar",
+      "CREATE": "Criar chatbot"
+    },
+    "TEMPLATES": {
+      "BLANK": {
+        "NAME": "Em branco",
+        "DESCRIPTION": "Um menu inicial e a transferência para atendimento."
+      },
+      "LAURA_CLOUD": {
+        "NAME": "Laura - WhatsApp oficial (API)",
+        "DESCRIPTION": "Atendimento completo da Laura com menus em botões e lista do WhatsApp."
+      },
+      "LAURA_EVOLUTION": {
+        "NAME": "Laura - Evolution",
+        "DESCRIPTION": "Atendimento completo da Laura com menus por digitação do número."
+      }
+    },
+    "INBOX": {
+      "LABEL": "Caixa de entrada que responde",
+      "HELP": "As mensagens do chatbot saem pelo número desta caixa. Cada caixa aceita um chatbot.",
+      "EMPTY": "Nenhuma caixa de entrada cadastrada.",
+      "CHANNEL": {
+        "WHATSAPP": "WhatsApp oficial",
+        "API": "API (Evolution e outros)",
+        "WEBSITE": "Chat do site",
+        "OTHER": "Outro canal"
+      }
+    },
+    "TIMING": {
+      "INACTIVITY_TITLE": "Cliente parou de responder",
+      "INACTIVITY_BEFORE": "Se o cliente ficar",
+      "INACTIVITY_AFTER": "minutos sem responder, encerrar e enviar:",
+      "INACTIVITY_PLACEHOLDER": "Mensagem de encerramento",
+      "MENU_TITLE": "Validade do menu",
+      "MENU_BEFORE": "Depois de",
+      "MENU_AFTER": "minutos sem resposta, a próxima mensagem do cliente recomeça do início.",
+      "UNRECOGNIZED_TITLE": "Quando o chatbot não entende a resposta",
+      "COOLDOWN_BEFORE": "Repetir este aviso no máximo a cada",
+      "COOLDOWN_AFTER": "minutos.",
+      "DELAY_BEFORE": "Esperar",
+      "DELAY_AFTER": "milissegundos entre uma mensagem e outra."
+    },
+    "EDITOR": {
+      "LOOSE_BLOCKS": "Blocos sem ligação",
+      "START": "Início",
+      "STEP": "Etapa {n}",
+      "TARGET_PLACEHOLDER": "Escolha o próximo bloco",
+      "TARGET_EXISTING": "Ir para um bloco existente",
+      "TARGET_NEW": "Criar um novo bloco",
+      "SET_START": "Começar por aqui",
+      "DELETE_BLOCK": "Excluir bloco",
+      "UNSAVED": "Alterações não salvas",
+      "TAB_FLOW": "Fluxo",
+      "TAB_SETTINGS": "Configurações",
+      "PROBLEMS": "{n} bloco para revisar | {n} blocos para revisar",
+      "TEST": "Testar",
+      "SAVE": "Salvar",
+      "PUBLISH": "Publicar",
+      "ADD_BLOCK": "Adicionar bloco"
+    },
+    "BLOCKS": {
+      "MESSAGE": {
+        "NAME": "Mensagem",
+        "HELP": "Envia um texto e, se quiser, um link ou um cartão de contato. Depois segue para o próximo bloco.",
+        "TEXT_LABEL": "Texto da mensagem"
+      },
+      "MENU": {
+        "NAME": "Menu",
+        "HELP": "Faz uma pergunta com opções. Cada opção leva o cliente para um bloco.",
+        "TEXT_LABEL": "Pergunta do menu"
+      },
+      "QUESTION": {
+        "NAME": "Pergunta",
+        "HELP": "Pede uma informação ao cliente (como o CPF), confere se é válida e guarda a resposta.",
+        "TEXT_LABEL": "O que perguntar"
+      },
+      "CONDITION": {
+        "NAME": "Condição",
+        "HELP": "Segue por caminhos diferentes conforme uma resposta guardada."
+      },
+      "TABLE_MENU": {
+        "NAME": "Menu de uma tabela",
+        "HELP": "Monta as opções do menu a partir de uma coluna da tabela (por exemplo, os estados).",
+        "TEXT_LABEL": "Pergunta do menu"
+      },
+      "TABLE_SEARCH": {
+        "NAME": "Busca em tabela",
+        "HELP": "Mostra uma lista da tabela e encontra a linha que o cliente digitar (código ou nome).",
+        "TEXT_LABEL": "Texto antes da lista"
+      },
+      "WEBHOOK": {
+        "NAME": "Ação externa",
+        "HELP": "Envia as respostas do cliente para outro sistema (por exemplo, um fluxo do n8n) e usa o retorno."
+      },
+      "HANDOFF": {
+        "NAME": "Transferir para atendimento",
+        "HELP": "Passa a conversa para uma pessoa. O chatbot para de responder até a conversa ser resolvida.",
+        "TEXT_LABEL": "Mensagem ao cliente antes de transferir"
+      },
+      "END": {
+        "NAME": "Encerrar",
+        "HELP": "Finaliza o atendimento automático. A próxima mensagem do cliente recomeça do início.",
+        "TEXT_LABEL": "Mensagem de despedida"
+      },
+      "DB_QUERY": {
+        "NAME": "Consulta ao banco",
+        "HELP": "Busca dados em um banco PostgreSQL (por exemplo, o ERP) com as respostas do cliente e envia o resultado em uma mensagem."
+      }
+    },
+    "FIELDS": {
+      "BLOCK_NAME": "Nome do bloco",
+      "URL_PLACEHOLDER": "https://",
+      "WEBHOOK_URL": "Endereço (URL)",
+      "WEBHOOK_HELP": "Precisa começar com https. Se o sistema devolver um campo message, ele é enviado ao cliente.",
+      "INSERT": "Inserir:",
+      "CONTACT_NAME": "Nome do cliente",
+      "LINK": "Enviar um link",
+      "LINK_LABEL": "Texto do link (ex.: Acessar Pix)",
+      "CONTACT": "Enviar um contato",
+      "CONTACT_CARD_NAME": "Nome do contato",
+      "CONTACT_CARD_PHONE": "Telefone com DDI e DDD",
+      "OPTIONS": "Opções",
+      "OPTIONS_HELP_NATIVE": "Até 3 opções viram botões; de 4 a 10 viram uma lista. Máximo de 24 letras por opção.",
+      "OPTIONS_HELP_TEXT": "O cliente responde digitando o número da opção. Máximo de 10 opções.",
+      "OPTION_PLACEHOLDER": "Texto da opção",
+      "ADD_OPTION": "Adicionar opção",
+      "VALIDATION": "Tipo de resposta esperada",
+      "INVALID_TEXT": "Mensagem quando a resposta é inválida",
+      "TABLE": "Tabela",
+      "COLUMN": "Coluna que vira as opções",
+      "FILTER": "Mostrar só as linhas em que",
+      "NO_FILTER": "Todas as linhas",
+      "SEARCH_COLUMNS": "O cliente pode buscar por",
+      "LIST_TEMPLATE": "Como mostrar cada linha",
+      "LIST_TEMPLATE_HELP": "Escreva o nome das colunas entre chaves duplas, como no exemplo do modelo.",
+      "NOT_FOUND_TEXT": "Mensagem quando não encontra",
+      "VARIABLE": "Guardar a resposta como",
+      "VARIABLE_PLACEHOLDER": "Ex.: cpf",
+      "VARIABLE_HELP": "Use este nome para reaproveitar a resposta em outras mensagens.",
+      "RULES": "Regras",
+      "ADD_RULE": "Adicionar regra",
+      "ELSE": "Se nenhuma regra valer, ir para",
+      "TEAM": "Time que recebe",
+      "ANY_TEAM": "Todos da caixa de entrada",
+      "AGENT": "Atendente",
+      "ANY_AGENT": "Quem estiver disponível",
+      "AGENT_HELP": "Se escolher um atendente, a conversa já chega atribuída a ele.",
+      "LABELS": "Etiquetas da conversa",
+      "HANDOFF_PUSH": "Quem recebe a conversa ganha uma notificação push do TopZap e uma nota com o caminho que o cliente fez no chatbot.",
+      "BACK": "Permitir voltar",
+      "BACK_HELP": "O cliente digita 0 para voltar ao passo anterior.",
+      "NEXT": "Depois, ir para",
+      "NEXT_SUCCESS": "Se der certo, ir para",
+      "NEXT_ERROR": "Se der erro, ir para"
+    },
+    "VALIDATIONS": {
+      "TEXT": "Qualquer texto",
+      "NUMBER": "Número",
+      "CPF": "CPF",
+      "EMAIL": "E-mail",
+      "DATE": "Data (dia/mês/ano)"
+    },
+    "OPERATORS": {
+      "EQUALS": "é igual a",
+      "NOT_EQUALS": "é diferente de",
+      "CONTAINS": "contém",
+      "PRESENT": "está preenchido",
+      "BLANK": "está vazio"
+    },
+    "PROBLEMS": {
+      "TEXT": "Escreva a mensagem deste bloco.",
+      "TARGET": "Escolha o próximo bloco em todas as saídas.",
+      "OPTIONS": "Adicione ao menos uma opção.",
+      "OPTION_LABEL": "Há opção sem texto.",
+      "VARIABLE": "Diga com que nome guardar a resposta.",
+      "TABLE": "Escolha a tabela.",
+      "URL": "Informe um endereço que comece com https.",
+      "CREDENTIAL": "Escolha a conexão com o banco de dados.",
+      "SQL": "Escreva a consulta começando por SELECT.",
+      "ROW_TEMPLATE": "Defina como mostrar cada linha do resultado."
+    },
+    "PREVIEW": {
+      "TITLE": "Testar conversa",
+      "MODE_NATIVE": "Simulação com botões do WhatsApp. Nada é enviado.",
+      "MODE_TEXT": "Simulação por digitação. Nada é enviado.",
+      "RESTART": "Recomeçar",
+      "ONLINE": "online",
+      "SEE_OPTIONS": "Ver opções",
+      "INPUT_PLACEHOLDER": "Digite como se fosse o cliente",
+      "CONTACT_NAME": "Maria",
+      "BACK": "Voltar",
+      "TYPE_NUMBER": "Digite o número da opção desejada.",
+      "WEBHOOK": "Ação externa (simulada como sucesso)",
+      "HANDOFF": "Conversa transferida para um atendente",
+      "FINISHED": "Atendimento automático encerrado",
+      "MISSING_BLOCK": "Este caminho ainda não tem próximo bloco",
+      "FIRST_MESSAGE": "Oi",
+      "DB_QUERY": "Consulta ao banco (simulada como sucesso)"
+    },
+    "SETTINGS": {
+      "INBOX_TITLE": "Caixa de entrada e modo de resposta",
+      "TIMING_TITLE": "Tempos e mensagens automáticas"
+    },
+    "DATABASE": {
+      "TITLE": "Conexões com banco de dados",
+      "DESCRIPTION": "Credenciais de bancos PostgreSQL que o chatbot pode consultar, como o ERP.",
+      "NEW": "Nova conexão",
+      "EMPTY": "Nenhuma conexão cadastrada.",
+      "SUMMARY": "{host}:{port} · banco {database} · SSL {ssl}",
+      "EDIT_TITLE": "Conexão com banco de dados",
+      "EDIT_DESCRIPTION": "Informe os dados de acesso ao PostgreSQL. Use um usuário somente de leitura.",
+      "SAVE": "Salvar conexão",
+      "NAME": "Nome da conexão",
+      "NAME_PLACEHOLDER": "Ex.: ERP SETA",
+      "HOST": "Servidor (host)",
+      "HOST_PLACEHOLDER": "Ex.: db.empresa.com.br",
+      "PORT": "Porta",
+      "DATABASE": "Banco de dados",
+      "USERNAME": "Usuário",
+      "PASSWORD": "Senha",
+      "PASSWORD_KEEP": "Deixe em branco para manter a atual",
+      "SSL_MODE": "Modo SSL",
+      "SSL_OPTION": "{mode} — {help}",
+      "SSL": {
+        "DISABLE": "sem criptografia",
+        "ALLOW": "usa SSL só se o servidor exigir",
+        "PREFER": "tenta SSL e, se não der, conecta sem",
+        "REQUIRE": "sempre com SSL, sem conferir o certificado",
+        "VERIFY_CA": "SSL conferindo quem emitiu o certificado",
+        "VERIFY_FULL": "SSL conferindo o certificado e o endereço do servidor"
+      },
+      "TEST": "Testar conexão",
+      "TEST_OK": "Conexão funcionando.",
+      "SECURITY_HELP": "A senha fica guardada no servidor e não é mostrada novamente. O chatbot só executa consultas de leitura (SELECT).",
+      "DELETE_TITLE": "Excluir a conexão {name}?",
+      "DELETE_DESCRIPTION": "Os blocos de consulta que usam esta conexão deixarão de funcionar."
+    },
+    "DB_QUERY": {
+      "CREDENTIAL": "Conexão com o banco",
+      "CREDENTIAL_PLACEHOLDER": "Escolha a conexão",
+      "CREDENTIAL_HELP": "As conexões são cadastradas na lista de chatbots, em Conexões com banco de dados.",
+      "SQL": "Consulta (SELECT)",
+      "SQL_PLACEHOLDER": "select coluna1, coluna2 from tabela where cpf = {'{{'}cpf{'}}'}",
+      "SQL_HELP": "Escreva o nome da resposta entre chaves duplas, sem aspas, onde ela entra na consulta. O valor é enviado separado do texto da consulta, de forma segura.",
+      "INSERT_ANSWER": "Inserir resposta do cliente:",
+      "TEST_TITLE": "Testar a consulta",
+      "SAMPLE_PLACEHOLDER": "Valor de exemplo",
+      "RUN": "Executar consulta",
+      "RUN_RESULT": "A consulta funcionou e trouxe {n} linha. | A consulta funcionou e trouxe {n} linhas.",
+      "COLUMNS": "Colunas do resultado",
+      "COLUMNS_HELP": "Toque na coluna para colocá-la na mensagem e escolha como o valor aparece.",
+      "FORMATS": {
+        "TEXT": "Texto",
+        "DATE": "Data",
+        "MONEY": "Dinheiro (R$)"
+      },
+      "INTRO": "Texto antes da lista",
+      "ROW": "Como mostrar cada linha",
+      "ROW_HELP": "Este trecho se repete para cada linha encontrada. numero é a posição da linha (1, 2, 3...).",
+      "FOOTER": "Texto depois da lista",
+      "PREVIEW": "Prévia da mensagem"
+    }
+  }
+}

@@ -901,6 +901,13 @@ const menuItems = computed(() => {
           to: accountScopedRoute('agent_bots'),
         },
         {
+          name: 'Settings Chatbots',
+          label: t('SIDEBAR.CHATBOTS'),
+          icon: 'i-lucide-workflow',
+          to: accountScopedRoute('chatbots_list'),
+          activeOn: ['chatbots_list', 'chatbots_edit'],
+        },
+        {
           name: 'Settings Macros',
           label: t('SIDEBAR.MACROS'),
           icon: 'i-lucide-toy-brick',

@@ -326,6 +326,7 @@ pt_BR:
       sla_missed_next_response: 'Meta de SLA de Próxima Resposta não alcançada para a conversa (#%{display_id})'
       sla_missed_resolution: 'Meta de SLA de Resolução não alcançada para a conversa (#%{display_id})'
       voice_call_missed: 'Chamada perdida · %{inbox_name}'
+      chatbot_handoff: 'Novo atendimento (#%{display_id}) transferido pelo chatbot em %{inbox_name}'
     attachment: 'Anexo'
     no_content: 'Sem conteúdo'
   conversations:
@@ -1099,3 +1100,11 @@ pt_BR:
       name_required: "O nome do contato é obrigatório."
       invalid_csat: "send_csat deve ser true ou false."
       template_required: "Selecione um template aprovado com o nome e idioma configurados. Sincronize os templates da caixa se necessário."
+  chatbot:
+    back_option: "Voltar"
+    type_option_number: "Digite o número da opção desejada."
+    database:
+      only_select: "A consulta precisa ser um único SELECT."
+    handoff_note:
+      title: "Transferido pelo chatbot %{flow}"
+      path: "Caminho no bot"

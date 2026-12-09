@@ -1,0 +1,13 @@
+json.id resource.id
+json.name resource.name
+json.description resource.description
+json.status resource.status
+json.inbox_id resource.inbox_id
+json.inbox_name resource.inbox&.name
+json.channel_type resource.inbox&.channel_type
+json.native_menu resource.native_menu?
+json.settings resource.settings
+json.graph resource.graph
+json.published_at resource.published_at&.to_i
+json.published_version resource.published_version&.number
+json.updated_at resource.updated_at.to_i
